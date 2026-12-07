@@ -11,6 +11,7 @@ final class TranslateWindowController: NSWindowController, NSWindowDelegate, WKN
         config.websiteDataStore = .default()        // вход в аккаунт и настройки сохраняются
         config.preferences.isElementFullscreenEnabled = true
         config.userContentController.addUserScript(Site.style)
+        config.userContentController.addUserScript(SiteTheme.shadows)
         // Представляемся Safari той версии, что стоит на Маке: движок у нас тот же. Если называться Chrome,
         // Google замечает несовпадение и не пускает в аккаунт («This browser or app may not be secure»),
         // а без слова Safari принимает окно за встроенный браузер.
